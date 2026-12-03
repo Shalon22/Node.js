@@ -1,5 +1,5 @@
-import { add, subtract, divide, multiply as times } from './math.js';
-import * as math from './math.js';
+import { add, subtract, divide, multiply as times } from '../math.js';
+import * as math from '../math.js';
 import greeting from './greetings.js';
 
 const username = "Ann";

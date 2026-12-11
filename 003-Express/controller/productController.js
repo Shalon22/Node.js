@@ -4,8 +4,6 @@ const products = database.products
 console.log(products)
 console.log(database.products)
 
-
-
 export default database;
 //returns all the products
 export const getAllProducts = (req, res) => {

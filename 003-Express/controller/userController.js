@@ -60,3 +60,15 @@ export const updateUser = (req, res) => {
     }
     return res.json(users)
 }
+//delete a user
+export const deleteUser = (req, res) => {
+    //user id from the request parameter
+    const userId = req.params.id
+    const userIndex = users.findIndex((user) => user.id === Number(userId)) //returns the index of the user
+const deletedUser = users.splice(userIndex, 1)
+return res.json({
+    "message": "User deleted succcessfully",
+    user:deletedUser[0]
+})
+
+}

@@ -5,11 +5,15 @@ import database from "./Db/database.js"
 console.log(database)
 const app = express()
 import userRoutes from "./Routes/user.routes.js"
+import categoryRoutes from "./Routes/category.routes.js" 
+import orderRoutes from "./Routes/orders.routes.js"
 
-//middleware
+//middleware       
 app.use(express.json()) //inbuilt method for reading json data
 app.use("/products", productRoutes)
 app.use("/users",userRoutes)
+app.use("/categories", categoryRoutes)
+app.use("/orders", orderRoutes)
 console.log(database.products)
 //mock database of products
 const products = database.products

@@ -57,7 +57,7 @@ export const customerOrders = (req, res) => {
       })
 }
 //getting a single order + items + customer
-export const getOneOrderBy =(req, res) => {
+export const getOneOrder =(req, res) => {
 // getting id from the params
 const { id } = req.params
 const order = orders.find((o) => o.id === Number(id))
@@ -69,5 +69,10 @@ const customer = users.find((u) => u.id === order.user_id)
         product  
       }   
     })
-    return 
+    return res.json({
+      ...order,
+      customer,
+      items 
+    })
+    
 }

@@ -1,5 +1,5 @@
 import express from "express";
-import { getAllOrders, customerOrders,getOneOrder} from "../controller/orderController.js";
+import { getAllOrders,customerOrders,getOneOrder} from "../controller/orderController.js";
 
 const route = express.Router();
 
